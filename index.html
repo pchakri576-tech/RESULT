@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+    <h1>Examination Results Portal</h1>
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Academic Year 2025-26</h2>
+
+<h3>B.Tech II Semester</h3>
+
+<h4>Regular / Supplementary Examination June 2026</h4>
+
+<div class="logo">
+    <!-- Put logo.png inside images folder -->
+    <!-- <img src="images/logo.png" alt="Logo"> -->
+</div>
+
+<div class="line"></div>
+
+<label>Hall Ticket Number</label>
+
+<input
+type="text"
+id="hallticket"
+placeholder="Enter Hall Ticket Number">
+
+<button onclick="searchResult()">
+Search Result
+</button>
+
+<div id="loader"></div>
+
+<div id="resultBox" style="display:none;">
+
+<hr>
+
+<h2>Student Result</h2>
+
+<table class="details">
+
+<tr>
+<th>Hall Ticket</th>
+<td id="htno"></td>
+</tr>
+
+<tr>
+<th>Student Name</th>
+<td id="name"></td>
+</tr>
+
+<tr>
+<th>Branch</th>
+<td id="branch"></td>
+</tr>
+
+<tr>
+<th>Semester</th>
+<td>II Semester</td>
+</tr>
+
+</table>
+
+<br>
+
+<table class="marks">
+
+<thead>
+
+<tr>
+<th>Subject Code</th>
+<th>Subject Name</th>
+<th>Internal</th>
+<th>External</th>
+<th>Total</th>
+<th>Grade</th>
+<th>Credits</th>
+</tr>
+
+</thead>
+
+<tbody id="marksTable">
+</tbody>
+
+</table>
+
+<div class="summary">
+
+<h3 id="sgpa"></h3>
+
+<h3 id="cgpa"></h3>
+
+<h2 id="status"></h2>
+
+</div>
+
+<br>
+
+<button onclick="window.print()">
+Print Result
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
